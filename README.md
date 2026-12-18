@@ -1,24 +1,15 @@
-# FlectonePulseAddon
+# FlectonePulseAddon (standalone)
 
-Simple addon templates for **FlectonePulse 1.16.0+**, split into two branches.
+Minimal cross-platform addon for **FlectonePulse 1.16.0+**. Sends a greeting when a player joins, with settings loaded from `.yml` files in `src/main/resources`.
 
-## Branches
-
-| Branch | Description |
-|--------|-------------|
-| `standalone` | Cross-platform jar for `FlectonePulse/addons` with `.yml` config and localization resources |
-| `plugin` | Bukkit/Paper plugin that registers an addon via `AddonRegistry.register()` with Java `record` config |
-
-## Usage
+## Build and install
 
 ```bash
-git checkout standalone
+./gradlew build
 ```
 
-```bash
-git checkout plugin
-```
+Drop `build/libs/FlectonePulseStandaloneAddon-1.0.0.jar` into
 
-## Docs
-
-[FlectonePulse API documentation](https://flectone.net/pulse/docs/api/addons)
+- **Bukkit / Paper / Folia** `plugins/FlectonePulse/addons/`
+- **Fabric / NeoForge / Sponge** `config/flectonepulse/addons/`
+- **Hytale** `FlectonePulse/addons/`

@@ -1,0 +1,25 @@
+plugins {
+    id "java"
+}
+
+group = "net.flectone.pulse.addon"
+version = "1.0.0"
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly "net.flectone.pulse:api:1.16.0"
+    annotationProcessor "net.flectone.pulse:api:1.16.0"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+}
