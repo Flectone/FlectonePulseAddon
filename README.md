@@ -6,17 +6,19 @@ Simple addon templates for **FlectonePulse 1.16.0+**, split into two branches.
 
 | Branch | Description |
 |--------|-------------|
-| `standalone` | Cross-platform jar for `FlectonePulse/addons` with `.yml` config and localization resources |
-| `plugin` | Bukkit/Paper plugin that registers an addon via `AddonRegistry.register()` with Java `record` config |
+| [`standalone`](https://github.com/Flectone/FlectonePulseAddon/tree/standalone) | Cross-platform jar for `FlectonePulse/addons` with `.yml` config and localization resources |
+| [`plugin`](https://github.com/Flectone/FlectonePulseAddon/tree/plugin) | Bukkit/Paper plugin that registers an addon via `AddonRegistry.register()` with Java `record` config |
 
 ## Usage
 
+Clone the repository and switch to the branch you need:
+
 ```bash
-git checkout standalone
+git clone -b standalone https://github.com/Flectone/FlectonePulseAddon.git
 ```
 
 ```bash
-git checkout plugin
+git clone -b plugin https://github.com/Flectone/FlectonePulseAddon.git
 ```
 
 ## Docs
