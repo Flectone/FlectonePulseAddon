@@ -1,24 +1,11 @@
-# FlectonePulseAddon
+# FlectonePulseAddon (plugin)
 
-Simple addon templates for **FlectonePulse 1.16.0+**, split into two branches.
+Minimal **Bukkit / Paper** plugin that registers a FlectonePulse addon manually via `AddonRegistry.register()` and adds a custom `<example>` MiniMessage tag configured in `message.yml`.
 
-## Branches
-
-| Branch | Description |
-|--------|-------------|
-| `standalone` | Cross-platform jar for `FlectonePulse/addons` with `.yml` config and localization resources |
-| `plugin` | Bukkit/Paper plugin that registers an addon via `AddonRegistry.register()` with Java `record` config |
-
-## Usage
+## Build and install
 
 ```bash
-git checkout standalone
+./gradlew build
 ```
 
-```bash
-git checkout plugin
-```
-
-## Docs
-
-[FlectonePulse API documentation](https://flectone.net/pulse/docs/api/addons)
+Drop `build/libs/FlectonePulsePluginAddon-1.0.0.jar` into your server's `plugins/` folder alongside FlectonePulse.
